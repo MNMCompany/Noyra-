@@ -1,0 +1,16 @@
+[
+  {
+    "slug": "sustainable-routines",
+    "title": "Designing a Sustainable Beauty Routine",
+    "excerpt": "Practical steps to reduce waste and choose better.",
+    "image": "/images/blog/routine.jpg",
+    "content": "<p>A sustainable routine starts with mindful choices—opting for refillable packaging, multi-use products, and ingredients sourced with transparency...</p>"
+  },
+  {
+    "slug": "ingredients-we-love",
+    "title": "Ingredients We Love",
+    "excerpt": "Our favorite botanicals and why they work.",
+    "image": "/images/blog/ingredients.jpg",
+    "content": "<p>From niacinamide to green tea, we select actives backed by research and blended to minimize irritation while maximizing results...</p>"
+  }
+]

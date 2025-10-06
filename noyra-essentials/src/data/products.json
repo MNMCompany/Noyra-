@@ -1,0 +1,82 @@
+[
+  {
+    "id": "serum-01",
+    "name": "Botanical Renewal Serum",
+    "collection": "Skincare",
+    "price": 48,
+    "ingredients": ["Niacinamide", "Hyaluronic Acid", "Green Tea"],
+    "sustainability": "Glass bottle, recycled paper label",
+    "image": "/images/products/serum.jpg",
+    "description": "A lightweight serum that brightens and hydrates for an even, radiant complexion."
+  },
+  {
+    "id": "cleanser-01",
+    "name": "Gentle Cream Cleanser",
+    "collection": "Skincare",
+    "price": 26,
+    "ingredients": ["Aloe", "Chamomile", "Squalane"],
+    "sustainability": "Aluminum tube, FSC carton",
+    "image": "/images/products/cleanser.jpg",
+    "description": "A soothing, non-stripping cleanser that leaves skin soft and balanced."
+  },
+  {
+    "id": "body-oil-01",
+    "name": "Nourishing Body Oil",
+    "collection": "Bodycare",
+    "price": 34,
+    "ingredients": ["Jojoba", "Rosehip", "Vitamin E"],
+    "sustainability": "Glass bottle, compostable filler",
+    "image": "/images/products/body-oil.jpg",
+    "description": "A fast-absorbing body oil for deep hydration and a satin glow."
+  },
+  {
+    "id": "shampoo-01",
+    "name": "Balancing Shampoo Bar",
+    "collection": "Hair",
+    "price": 14,
+    "ingredients": ["Coconut-derived surfactants", "Neem", "Rosemary"],
+    "sustainability": "Plastic-free, recyclable wrap",
+    "image": "/images/products/shampoo-bar.jpg",
+    "description": "A gentle, pH-balanced shampoo bar that cleanses without stripping."
+  },
+  {
+    "id": "conditioner-01",
+    "name": "Silk Conditioner",
+    "collection": "Hair",
+    "price": 18,
+    "ingredients": ["Shea Butter", "Oat Protein", "Argan Oil"],
+    "sustainability": "Refill pouch available",
+    "image": "/images/products/conditioner.jpg",
+    "description": "A silicone-free conditioner for smooth, detangled, glossy hair."
+  },
+  {
+    "id": "lip-tint-01",
+    "name": "Tinted Lip Balm",
+    "collection": "Makeup",
+    "price": 16,
+    "ingredients": ["Beeswax", "Cocoa Butter", "Mineral Pigments"],
+    "sustainability": "Recyclable tin",
+    "image": "/images/products/lip-tint.jpg",
+    "description": "A sheer, buildable tint with buttery hydration."
+  },
+  {
+    "id": "mask-01",
+    "name": "Purifying Clay Mask",
+    "collection": "Skincare",
+    "price": 22,
+    "ingredients": ["Kaolin", "Charcoal", "Willow Bark"],
+    "sustainability": "Glass jar, metal lid",
+    "image": "/images/products/mask.jpg",
+    "description": "Draws out impurities while soothing and refining pores."
+  },
+  {
+    "id": "hand-cream-01",
+    "name": "Restorative Hand Cream",
+    "collection": "Bodycare",
+    "price": 14,
+    "ingredients": ["Shea Butter", "Calendula", "Glycerin"],
+    "sustainability": "Aluminum tube",
+    "image": "/images/products/hand-cream.jpg",
+    "description": "Rich moisture without residue, for hands that feel renewed."
+  }
+]
